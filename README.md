@@ -15,6 +15,7 @@ GitHub 倉庫：https://github.com/pin0513/paul-work-guides（私有）
 | `charter/保羅協作憲章.md` | 協作憲章正文（目前 v1.1，共 10 條） |
 | `charter/專業依據.md` | 各條文對應的專業依據（只寫公認事實，不編數字） |
 | `learning/2026-12-05_各bot學習總結.md` | 2026-12-05 各 bot 近 7 天學習與工作總結 |
+| `learning/2026-12-05_bot規則衝突掃描.md` | 各 bot 現行規則對照憲章 v1.1 的唯讀掃描與廣播建議（v1.1 之後新增，不另打 tag） |
 
 ## 用途
 
