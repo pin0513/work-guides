@@ -2,7 +2,7 @@
 
 本倉庫是「工作導引與學習」的**正本**，以語意化版本管理各次修訂。閱讀版筆記本放在 Google Drive 資料夾「保羅工作導引與學習」，內容與正本對齊，方便一眼看完目錄。
 
-目前版本：**v1.1**（2026-12-05，Asia/Taipei）
+目前版本：**v1.1**（main 正本，2026-12-05，Asia/Taipei）。本分支 `charter-v1.2-trial` 另放 v1.2 草案，供進階保羅粉專小編試行一週；尚未定案、尚未打 tag、尚未合併到 main。
 
 GitHub 倉庫：https://github.com/pin0513/paul-work-guides（私有）
 
@@ -12,7 +12,8 @@ GitHub 倉庫：https://github.com/pin0513/paul-work-guides（私有）
 | --- | --- |
 | `README.md` | 本檔：用途、目錄與版本規則 |
 | `CHANGELOG.md` | 變更紀錄 |
-| `charter/保羅協作憲章.md` | 協作憲章正文（目前 v1.1，共 10 條） |
+| `charter/保羅協作憲章.md` | 協作憲章正文（本分支為 v1.2 草案；main 仍為 v1.1） |
+| `charter/精簡版.md` | 給 bot 說明檔用的 v1.2 摘要（草案，試行用） |
 | `charter/專業依據.md` | 各條文對應的專業依據（只寫公認事實，不編數字） |
 | `learning/2026-12-05_各bot學習總結.md` | 2026-12-05 各 bot 近 7 天學習與工作總結 |
 | `learning/2026-12-05_bot規則衝突掃描.md` | 各 bot 現行規則對照憲章 v1.1 的唯讀掃描與廣播建議（v1.1 之後新增，不另打 tag） |
