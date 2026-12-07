@@ -12,7 +12,7 @@ GitHub 倉庫：https://github.com/pin0513/paul-work-guides（私有）
 | --- | --- |
 | `README.md` | 本檔：用途、目錄與版本規則 |
 | `CHANGELOG.md` | 變更紀錄 |
-| `charter/保羅協作憲章.md` | 協作憲章正文（本分支為 v1.2 草案；main 仍為 v1.1） |
+| `charter/bot協作憲章.md` | 協作憲章正文（本分支為 v1.2 草案；main 仍為 v1.1） |
 | `charter/精簡版.md` | 給 bot 說明檔用的 v1.2 摘要（草案，試行用） |
 | `charter/專業依據.md` | 各條文對應的專業依據（只寫公認事實，不編數字） |
 | `learning/2026-12-05_各bot學習總結.md` | 2026-12-05 各 bot 近 7 天學習與工作總結 |
